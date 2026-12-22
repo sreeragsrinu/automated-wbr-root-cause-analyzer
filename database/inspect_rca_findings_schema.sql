@@ -1,0 +1,4 @@
+﻿DESCRIBE rca_category_contribution;
+DESCRIBE rca_store_contribution;
+DESCRIBE rca_product_contribution;
+DESCRIBE rca_weekly_summary;

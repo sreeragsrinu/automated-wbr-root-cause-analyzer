@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Large datasets and temporary data
+data/raw/
+data/processed/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+**/.transaction_backup/
+tmp/
+.dist/
+
+# Database backups
+database/*backup*.sql
+database/*backup*.SQL
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Database backups and temporary SQL files
+database/cart_database_backup.sql
+database/*_backup_*.sql
+database/*transaction_backup*
+*.transaction_backup
+
+# Internal development reports
+reports/*.txt
+
+# Temporary inspection script
+inspect_rca_schema.py
