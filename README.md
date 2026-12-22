@@ -410,7 +410,7 @@ Further ideas: dynamic Power BI commentary, anomaly detection, scheduled WBR gen
 BCA Data Science Graduate | Data Analytics | Business Intelligence | Operations Analytics
 
 GitHub: [@sreeragsrinu](https://github.com/sreeragsrinu)
-
+LinkedIn: https://www.linkedin.com/in/sreerag-s-9b25162a7/
 ---
 
 ## Acknowledgements
